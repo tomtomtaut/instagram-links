@@ -1,0 +1,66 @@
+:root {
+    --bg-gradient: linear-gradient(180deg, #b8b6ff 0%, #f9c5d1 100%);
+    --btn-bg: rgba(255, 255, 255, 0.8);
+    --btn-hover-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    --text-color: #333;
+    --border-radius: 50px;
+}
+
+* { margin: 0; padding: 0; box-box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid white;
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 5px; }
+.tagline { font-size: 0.9rem; opacity: 0.8; margin-bottom: 20px; }
+
+/* Styles des liens injectés */
+.link-card {
+    display: block;
+    background: var(--btn-bg);
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: all 0.3s ease; /* Animation fluide */
+    border: 1px solid transparent;
+}
+
+/* Hover : L'ombre que tu as demandée */
+@media (hover: hover) {
+    .link-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--btn-hover-shadow);
+        background: white;
+    }
+}
+
+/* Version Mobile : On désactive le transform pour éviter les bugs de scroll tactile */
+@media (max-width: 600px) {
+    .link-card:active {
+        transform: scale(0.98);
+    }
+}

@@ -1,0 +1,22 @@
+[
+    {
+      "title": "Notre Strava 🏔️",
+      "url": "https://strava.com/...",
+      "active": true
+    },
+    {
+      "title": "Notre carte de Randos 🗺️",
+      "url": "https://google.com/maps/...",
+      "active": true
+    },
+    {
+      "title": "Notre Tiktok 🎥",
+      "url": "https://tiktok.com/...",
+      "active": true
+    },
+    {
+      "title": "Notre OpenRunner 🥾",
+      "url": "https://openrunner.com/...",
+      "active": true
+    }
+  ]
